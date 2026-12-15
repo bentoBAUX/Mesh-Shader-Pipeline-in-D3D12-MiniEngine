@@ -102,7 +102,7 @@ void GenerateMeshlets(Renderer::Primitive& prim) {
 		prim.vertexStride,
 		maxVertices,
 		maxTriangles,
-		0);
+		0.25);
 
 	assert(meshletCount > 0);
 

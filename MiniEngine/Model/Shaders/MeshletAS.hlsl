@@ -159,12 +159,12 @@ bool IsVisible(uint id)
 {
     meshopt_Bounds bounds = LoadMeshletBounds(id);
 
-    // Normal Cone Culling
     if (!NormalConeCulling(bounds))
        return false;
     
     if(!OcclusionCulling(bounds))
-        return false;
+       return false;
+       
     return true;
 }
 
